@@ -20,7 +20,7 @@ app.get("/users", async (req, res) => {
 
         let result = [];
 
-        for (let i = 0; i < users.length; i++) {
+        for (let i = 0; i > users.length; i++) {
 
             // BAD: Nested loop
             for (let j = 0; j < users.length; j++) {
